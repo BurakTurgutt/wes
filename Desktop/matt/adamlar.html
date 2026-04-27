@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SafeMat</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="adamlar.css">
+    <link rel="icon" type="" href="resimler/logo.png">
+
+
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary" style="background-color: greenyellow !important;">
+        <div class="container-fluid">
+            <a class="navbar-brand ms-3" href="index.html"><img class="boyut1" src="resimler/logo.png" alt=""></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0" style="display: flex; gap: 30px; margin-left: 25%; ">
+                    <li class="nav-item  fs-3" style="font-weight: 500;">
+                        <a class="nav-link active renk1" aria-current="page" href="index1.html">Matematikçiler</a>
+                    </li>
+                    <li class="nav-item  fs-3" style="font-weight: 500;">
+                        <a class="nav-link active renk1" aria-current="page" href="index2.html">Konular</a>
+                    </li>
+                    <li class="nav-item  fs-3" style="font-weight: 500;">
+                        <a class="nav-link active renk1" aria-current="page" href="oyun.html">Oyunlar</a>
+                    </li>
+                    <li class="nav-item  fs-3" style="font-weight: 500;">
+                        <a class="nav-link active renk1" aria-current="page" href="forum.html">Forum</a>
+                    </li>
+
+
+                </ul>
+                <form class="d-flex ms-auto me-3" id="kullanici">
+                    <img class="boyut1" src="resimler/user.png" onclick="goster()" alt="User" style="cursor: pointer;">
+                </form>
+            </div>
+        </div>
+    </nav>
+    <div id="altEkran" style="width: 8%; border-radius: 30px; float: right; margin-top: 4px;" class="yok"
+        onclick="goster()">
+
+        <ul>
+            <a href="uyeOl.html">
+                <p class="yazi yok">Üye Ol</p>
+            </a>
+            <a href="girisYap.html">
+                <p class="yazi yok">Giriş Yap</p>
+            </a>
+        </ul>
+    </div>
+    <link rel="stylesheet" href="navbar.css">
+    <script src="navbar.js"></script>
+
+
+    <div class="mt-5 fs-5" style="width: 80vw; align-items: center; margin: auto;">
+        <div id="carouselExampleIndicators" class="carousel slide">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active" data-bs-interval="2000">
+                    <img id="resim" src="" class="d-block w-100" alt="...">
+                    <div id="p1" class="position-absolute start-50 translate-middle text-white fs-3 fw-bold"
+                        style="top: 90%;">
+
+                    </div>
+                </div>
+                <div class="carousel-item" data-bs-interval="2000"
+                    style="background-color: gray; height: 70vh; color: white;">
+                    <p id="yazi2"></p>
+                </div>
+                <div class="carousel-item" data-bs-interval="2000">
+                    <img id="resim2" src="" class="d-block w-100" da alt="...">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+
+        <a id="butongit" dhref=""><button type="button" class="btn btn-primary mt-2" style="margin-left: 80%;">Daha
+                Fazla Bilgi İçin
+                Tıklayın</button>
+        </a>
+    </div>
+
+
+
+
+
+    <script src="aa.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+</body>
+
+</html>

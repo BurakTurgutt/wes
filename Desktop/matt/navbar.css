@@ -1,0 +1,35 @@
+   a {
+       text-decoration: none;
+   }
+
+   .boyut1 {
+       height: auto;
+       width: 45px;
+   }
+
+   .yok {
+       color: white;
+   }
+
+   .gosterBorder {
+       border: 2px solid #A0D585;
+   }
+
+   .gosterYazi {
+       cursor: pointer;
+       font-weight: 500;
+       color: black !important;
+   }
+
+   #altEkran {
+       position: fixed;
+       margin-top: 5%;
+       /* navbar altı */
+       right: 10px;
+       z-index: 9999;
+       /* navbarın üstüne çıkarır */
+   }
+
+   .yok {
+       display: none;
+   }

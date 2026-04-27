@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SafeMat</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="icon" href="resimler/logo.png">
+
+    <style>
+        .boyut1 {
+            width: 70px;
+            height: auto;
+        }
+
+        .renk1 {
+            color: #263B6A !important;
+        }
+
+        .userMenu {
+            position: relative;
+        }
+
+        #altEkran {
+            width: 150px;
+            border: 2px solid #A0D585;
+            border-radius: 20px;
+            position: absolute;
+            right: 0;
+            top: 75px;
+            background: white;
+            display: none;
+            padding: 10px;
+            z-index: 999;
+        }
+
+        #altEkran p {
+            margin: 5px 0;
+            cursor: pointer;
+            font-weight: 500;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg" style="background-color:greenyellow;">
+
+        <div class="container-fluid">
+
+            <a class="navbar-brand ms-3" href="index.html">
+                <img class="boyut1" src="resimler/logo.png">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0" style="display:flex;gap:30px;margin-left:25%;">
+
+                    <li class="nav-item fs-3">
+                        <a class="nav-link renk1" href="index1.html">Matematikçiler</a>
+                    </li>
+
+                    <li class="nav-item fs-3">
+                        <a class="nav-link renk1" href="index2.html">Matematik Hakkında Bilgiler</a>
+                    </li>
+
+                    <li class="nav-item fs-3">
+                        <a class="nav-link renk1" href="oyun.html">Oyunlar</a>
+                    </li>
+
+                    <li class="nav-item fs-3">
+                        <a class="nav-link renk1" href="forum.html">Forum</a>
+                    </li>
+
+                </ul>
+
+                <div class="userMenu ms-auto me-3">
+
+                    <img class="boyut1" src="resimler/user.png" onclick="goster()" style="cursor:pointer;">
+
+                    <div id="altEkran"
+                        style="width: 8%; border: 2px solid #A0D585; border-radius: 30px; float: right; margin-top: 4px; display: none;">
+                        <p class="renk1">Giriş Yap</p>
+                        <p class="renk1">Üye Ol</p>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+    </nav>
+
+    <script>
+        const alt = document.getElementById("altEkran");
+
+        function goster() {
+
+
+            if (alt.style.display === "block") {
+                alt.style.display = "none";
+            } else {
+                alt.style.display = "block";
+            }
+
+        }
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
+```

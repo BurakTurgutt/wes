@@ -1,0 +1,436 @@
+<!-- <?php
+if (isset($_SESSION["username"])) {
+    echo "<h3>" . $_SESSION["username"] . " HOŞGELDİNİZ </h3>";
+}
+?> -->
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SafeMat</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="" href="resimler/logo.png">
+</head>
+
+<body>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            text-align: center;
+            overflow-x: hidden;
+            font-family: sans-serif;
+        }
+
+        .navbar {
+            background-color: #328E6E;
+            height: auto;
+            min-height: 80px;
+            width: 100%;
+            position: fixed;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 5%;
+        }
+
+        .logo {
+            width: 100px;
+            height: 100px;
+            cursor: pointer;
+            z-index: 1001;
+        }
+
+        .yonTuslari {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .yonTuslari a {
+            color: #E1EEBC;
+            text-decoration: none;
+            font-size: 16px;
+            margin: 0;
+        }
+
+        .yonTuslari a:hover {
+            color: antiquewhite;
+            transition: 0.5s;
+        }
+
+        .btnGiris {
+            border-radius: 10px;
+            border: 0;
+            padding: 10px 20px;
+            color: #E1EEBC;
+            font-size: 15px;
+            background-color: #67AE6E;
+            cursor: pointer;
+        }
+
+        .foto {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('resimler/foto1.png');
+            width: 100%;
+            height: 80vh;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            gap: 20px;
+            padding: 20px;
+
+        }
+
+        .foto h1 {
+            font-size: 2rem;
+            color: white;
+        }
+
+        .foto h3 {
+            font-size: 1.2rem;
+            color: white;
+        }
+
+        .btnHero {
+            background-color: rgba(127, 255, 189, 0.868);
+            color: white;
+            border-radius: 10px;
+            border: 0;
+            width: 180px;
+            height: 50px;
+            cursor: pointer;
+        }
+
+        .hakkinda {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 10%;
+            background-color: antiquewhite;
+            min-height: 300px;
+        }
+
+        .hakkinda h4 {
+            max-width: 900px;
+            line-height: 1.6;
+            font-weight: 400;
+        }
+
+        .genelHesap {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            padding: 40px 10px;
+        }
+
+        .HesapMakinesi {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            background-color: blanchedalmond;
+            width: 100%;
+            max-width: 400px;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .ekranGenel {
+            width: 100%;
+            margin-bottom: 15px;
+        }
+
+        .ekran {
+            width: 100%;
+            height: 70px;
+            border-radius: 10px;
+            border: 1px solid #ccc;
+            font-size: 25px;
+            padding: 10px;
+            text-align: right;
+        }
+
+        .tus {
+            height: 70px;
+            width: 70px;
+            border-radius: 50%;
+            border: 1px solid #333;
+            margin: 5px;
+            font-size: 20px;
+            background-color: white;
+            cursor: pointer;
+        }
+
+        .sifir {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .footer {
+            background: #111;
+            color: white;
+            padding: 20px;
+            margin-top: 50px;
+        }
+
+        @media (max-width: 992px) {
+            .navbar {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .logo {
+                position: static;
+                width: 80px;
+                height: 80px;
+            }
+
+            .yonTuslari {
+                margin-left: 0;
+            }
+
+            .btnGiris {
+                position: static;
+                width: 100%;
+                max-width: 200px;
+            }
+
+            .foto {
+                height: 60vh;
+                margin-top: 220px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .foto h1 {
+                font-size: 1.5rem;
+            }
+
+            .hakkinda h4 {
+                font-size: 1rem;
+            }
+
+            .tus {
+                width: 60px;
+                height: 60px;
+                font-size: 18px;
+            }
+
+            .HesapMakinesi {
+                max-width: 320px;
+            }
+
+            .foto {
+                margin-top: 250px;
+            }
+        }
+    </style>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary" style="background-color: greenyellow !important;">
+        <div class="container-fluid">
+            <a class="navbar-brand ms-3" href="index.html"><img class="boyut1" src="resimler/logo.png" alt=""></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0" style="display: flex; gap: 30px; margin-left: 25%; ">
+                    <li class="nav-item  fs-3" style="font-weight: 500;">
+                        <a class="nav-link active renk1" aria-current="page" href="index1.html">Matematikçiler</a>
+                    </li>
+                    <li class="nav-item  fs-3" style="font-weight: 500;">
+                        <a class="nav-link active renk1" aria-current="page" href="index2.html">Konular</a>
+                    </li>
+                    <li class="nav-item  fs-3" style="font-weight: 500;">
+                        <a class="nav-link active renk1" aria-current="page" href="oyun.html">Oyunlar</a>
+                    </li>
+                    <li class="nav-item  fs-3" style="font-weight: 500;">
+                        <a class="nav-link active renk1" aria-current="page" href="forum.html">Forum</a>
+                    </li>
+
+
+                </ul>
+                <form class="d-flex ms-auto me-3" id="kullanici">
+                    <img class="boyut1" src="resimler/user.png" onclick="goster()" alt="User" style="cursor: pointer;">
+                </form>
+            </div>
+        </div>
+    </nav>
+    <div id="altEkran" style="width: 8%; border-radius: 30px; float: right; " class="yok" onclick="goster()">
+
+        <ul>
+            <a href="uyeOl.html">
+                <p class="yazi yok">Üye Ol</p>
+            </a>
+            <a href="girisYap.html">
+                <p class="yazi yok">Giriş Yap</p>
+            </a>
+        </ul>
+    </div>
+    <link rel="stylesheet" href="navbar.css">
+    <script src="navbar.js"></script>
+
+    <script>
+        const alt = document.getElementById("altEkran");
+        const yazilar = document.querySelectorAll(".yazi");
+        let sayac = 1;
+
+        function goster() {
+            sayac++;
+
+            if (sayac % 2 != 0) {
+                alt.classList.remove("gosterBorder");
+                alt.classList.add("yok");
+                yazilar.forEach(yazi => {
+                    yazi.classList.remove("gosterYazi");
+                    yazi.classList.add("yok");
+                });
+            } else {
+                alt.classList.remove("yok");
+                alt.classList.add("gosterBorder");
+
+                yazilar.forEach(yazi => {
+                    yazi.classList.remove("yok");
+                    yazi.classList.add("gosterYazi");
+                });
+            }
+        }
+    </script>
+
+    <style>
+        a {
+            text-decoration: none;
+        }
+
+        .boyut1 {
+            height: auto;
+            width: 45px;
+        }
+
+        .yok {
+            color: white;
+        }
+
+        .gosterBorder {
+            border: 2px solid #A0D585;
+        }
+
+        .gosterYazi {
+            cursor: pointer;
+            font-weight: 500;
+            color: #263B6A !important;
+        }
+    </style>
+
+    <div class="hero">
+        <div class="foto">
+            <h1>Problemleri çöz, analitik düşün, geleceğini inşa et!</h1>
+            <h3>Sayfamıza göz atın</h3>
+            <button class="btnHero">Hemen Başla</button>
+        </div>
+
+        <h1 style="margin: 40px 10px; font-size: 1.8rem;">MATEMATİK NEDİR?</h1>
+        <hr>
+        <div class="hakkinda">
+            <h4>Matematik, yalnızca sayılar ve işlemlerden ibaret değil; dünyayı anlamamızı sağlayan temel bir düşünme
+                biçimidir. İnsanlar matematiği, doğadaki düzeni keşfetmek ve açıklamak için kullanır. Matematik, problem
+                çözme becerisini geliştirir ve günlük hayatta zamanı planlamaktan alışverişe kadar her alanda karşımıza
+                çıkar.</h4>
+        </div>
+    </div>
+
+    <div class="genelHesap">
+        <div class="HesapMakinesi">
+            <div class="ekranGenel">
+                <input type="text" id="ekran" class="ekran" readonly>
+            </div>
+
+            <button onclick="yaz('7')" class="tus">7</button>
+            <button onclick="yaz('8')" class="tus">8</button>
+            <button onclick="yaz('9')" class="tus">9</button>
+            <button onclick="yaz('+')" class="tus">+</button>
+
+            <button onclick="yaz('4')" class="tus">4</button>
+            <button onclick="yaz('5')" class="tus">5</button>
+            <button onclick="yaz('6')" class="tus">6</button>
+            <button onclick="yaz('-')" class="tus">-</button>
+
+            <button onclick="yaz('1')" class="tus">1</button>
+            <button onclick="yaz('2')" class="tus">2</button>
+            <button onclick="yaz('3')" class="tus">3</button>
+            <button onclick="yaz('/')" class="tus">÷</button>
+
+            <div class="sifir">
+                <button onclick="sil()" class="tus">⌫</button>
+                <button onclick="yaz('0')" class="tus">0</button>
+                <button onclick="hesapla()" class="tus">=</button>
+                <button onclick="yaz('*')" class="tus">x</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        © 2026 Matematik Platformu | İletişim | Hakkında | Tüm Hakları Saklıdır.
+    </footer>
+
+    <script>
+        var ifade = "";
+
+        function yaz(deger) {
+            ifade = ifade + deger;
+            document.getElementById("ekran").value = ifade;
+        }
+
+        function hesapla() {
+            try {
+                let sonuc = Function("return " + ifade)();
+                document.getElementById("ekran").value = sonuc;
+                ifade = sonuc.toString();
+            } catch (e) {
+                document.getElementById("ekran").value = "Hata";
+                ifade = "";
+            }
+        }
+
+        function sil() {
+            ifade = ifade.slice(0, -1);
+            document.getElementById("ekran").value = ifade;
+        }
+    </script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

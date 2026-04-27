@@ -1,0 +1,30 @@
+.card-img-top {
+    height: 250px;
+    object-fit: cover;
+    /* Resimlerin boyutlarını sabitler, yamulmayı önler */
+}
+
+.card {
+    transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    /* Üzerine gelince hafif yükselme efekti */
+}
+
+.card-title {
+    font-weight: bold;
+}
+
+.card-title.text-primary {
+    color: #328E6E !important;
+}
+
+.card-text {
+    color: #67AE6E !important;
+}
+
+a {
+    text-decoration: none;
+}

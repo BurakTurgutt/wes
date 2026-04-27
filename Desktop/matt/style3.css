@@ -1,0 +1,15 @@
+#g {
+    background-color: black;
+}
+
+#goruntu {
+    width: 30px;
+    height: 30px;
+    background-color: gray;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
